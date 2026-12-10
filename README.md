@@ -1,6 +1,6 @@
 # Student Profile Page
 
-A responsive, single-page student profile website created with HTML5 and CSS.
+A responsive, single-page student profile website created with HTML5 and CSS(internal styling).
 
 ## Project Overview
 
