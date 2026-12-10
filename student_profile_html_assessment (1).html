@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile | Ale</title>
+
+    <style>
+        /* General page styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #243047;
+            background-color: #f3f6fb;
+        }
+
+        /* Header and navigation */
+        header {
+            padding: 28px 8%;
+            color: #ffffff;
+            background-color: #14213d;
+        }
+
+        header h1 {
+            margin: 0 0 12px;
+            font-size: 2rem;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        nav a {
+            display: inline-block;
+            padding: 8px 14px;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            background-color: #2563eb;
+            outline: none;
+        }
+
+        /* Main content and sections */
+        main {
+            width: min(100% - 32px, 1000px);
+            margin: 36px auto;
+        }
+
+        section {
+            margin-bottom: 28px;
+            padding: 28px;
+            background-color: #ffffff;
+            border: 1px solid #e1e7f0;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(20, 33, 61, 0.06);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #14213d;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            margin-bottom: 6px;
+            color: #1d4ed8;
+        }
+
+        /* Student image */
+        section img {
+            display: block;
+            width: 160px;
+            height: 160px;
+            margin: 12px 0;
+            object-fit: cover;
+            border: 4px solid #dbeafe;
+            border-radius: 50%;
+        }
+
+        /* Project table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 14px;
+        }
+
+        caption {
+            margin-bottom: 12px;
+            font-weight: bold;
+            text-align: left;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            border: 1px solid #d7deea;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            color: #ffffff;
+            background-color: #1d4ed8;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f1f5f9;
+        }
+
+        /* Skills list */
+        section ul {
+            padding-left: 24px;
+        }
+
+        section li {
+            margin-bottom: 6px;
+        }
+
+        /* Contact form */
+        form p {
+            margin-bottom: 16px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            max-width: 600px;
+            padding: 11px 12px;
+            font: inherit;
+            color: #243047;
+            background-color: #ffffff;
+            border: 1px solid #b8c3d4;
+            border-radius: 6px;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: #2563eb;
+            outline: 3px solid #dbeafe;
+        }
+
+        button {
+            padding: 11px 20px;
+            font: inherit;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: #1d4ed8;
+            border: 0;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover,
+        button:focus {
+            background-color: #1e40af;
+        }
+
+        /* Footer */
+        footer {
+            padding: 22px 8%;
+            color: #ffffff;
+            text-align: center;
+            background-color: #14213d;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        footer a {
+            color: #bfdbfe;
+        }
+
+        /* Small-screen layout */
+        @media (max-width: 600px) {
+            header {
+                padding: 22px 6%;
+            }
+
+            main {
+                width: min(100% - 20px, 1000px);
+                margin: 20px auto;
+            }
+
+            section {
+                padding: 18px;
+            }
+
+            table {
+                font-size: 0.9rem;
+            }
+
+            th,
+            td {
+                padding: 8px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>Student Profile</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section aria-labelledby="student-heading">
+            <h2 id="student-heading">Student Information</h2>
+            <img
+                src="Screenshot 2026-12-10 121111.png"
+                width="240"
+                height="240"
+            >
+            <h3>Ale</h3>
+            <p><strong>Student ID:</strong> UGR-2026-014</p>
+            <p><strong>Department:</strong>Computer Science and Enginering </p>
+            <p>
+                Hello! I am a Computer Science and Enginering Student who enjoys learning how
+                websites are structured and building useful projects with HTML.
+            </p>
+        </section>
+
+        <section id="courses" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Project Information</h2>
+            <table>
+                <caption>Student Projects</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Project Name</th>
+                        <th scope="col">Technology</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Personal Profile Page</td>
+                        <td>HTML5</td>
+                        <td>Completed</td>
+                        <td>A webpage introducing the student and their skills.</td>
+                    </tr>
+                    <tr>
+                        <td>Course Registration Form</td>
+                        <td>HTML5 Forms</td>
+                        <td>In Progress</td>
+                        <td>A form for collecting course registration details.</td>
+                    </tr>
+                    <tr>
+                        <td>Student Results Table</td>
+                        <td>HTML5 Tables</td>
+                        <td>Planned</td>
+                        <td>A table for displaying student course results.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section aria-labelledby="skills-heading">
+            <h2 id="skills-heading">My Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>Problem Solving</li>
+                <li>Programming Fundamentals</li>
+                <li>Database Management</li>
+                <li>Teamwork and Communication</li>
+            </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Me</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="full-name">Full Name:</label>
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="full_name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="name@example.com"
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="subject">Subject:</label>
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter the subject"
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="message">Message:</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        cols="40"
+                        placeholder="Write your message here"
+                        required
+                    ></textarea>
+                </p>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ale . All rights reserved.</p>
+        <p>
+            Contact:
+            <a href="mailto:alinovashift@gmail.com">Click Here</a>
+        </p>
+    </footer>
+</body>
+</html>
